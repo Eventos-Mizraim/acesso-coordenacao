@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Área Coordenação de Eventos | Em Breve</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Black+Ops+One&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-dark: #050505;
+      --bg-panel: #0f0f0f;
+      --gold: #D4AF37;
+      --orange: #FF4500;
+      --text-main: #e0e0e0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top, #1a1a00 0%, #050505 60%);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .container {
+      max-width: 800px;
+      padding: 40px 20px;
+      animation: fadeIn 1s ease-out;
+    }
+
+    .logo {
+      margin-bottom: 30px;
+    }
+
+    .logo img {
+      max-width: 140px;
+      filter: drop-shadow(0 0 20px rgba(212,175,55,0.4));
+    }
+
+    h1 {
+      font-family: 'Black Ops One', cursive;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      color: var(--gold);
+      letter-spacing: 3px;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #aaa;
+      margin-bottom: 30px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .divider {
+      width: 120px;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 30px auto;
+    }
+
+    .description {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      max-width: 600px;
+      margin: 0 auto 40px;
+      color: #d0d0d0;
+    }
+
+    .status-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--bg-panel);
+      border: 1px solid #333;
+      border-left: 4px solid var(--gold);
+      padding: 15px 25px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+      animation: pulse 2s infinite;
+    }
+
+    .status-box i {
+      color: var(--orange);
+    }
+
+    .actions {
+      margin-top: 50px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 14px 32px;
+      border: none;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      cursor: pointer;
+      clip-path: polygon(10% 0, 100% 0, 100% 80%, 90% 100%, 0 100%, 0 20%);
+      transition: all 0.3s;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--orange), #cc3700);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255,69,0,0.5);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--gold);
+      color: var(--gold);
+    }
+
+    .btn-outline:hover {
+      background: var(--gold);
+      color: #000;
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 0.8rem;
+      color: #777;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 10px rgba(212,175,55,0.3); }
+      50% { box-shadow: 0 0 25px rgba(212,175,55,0.6); }
+      100% { box-shadow: 0 0 10px rgba(212,175,55,0.3); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="logo">
+      <img src="https://eventos-mizraim.github.io/gestao/Eventos.png" alt="Legendários Mizraim">
+    </div>
+
+    <h1>Área Coordenação</h1>
+    <h2>Gestão de Eventos</h2>
+
+    <div class="divider"></div>
+
+    <p class="description">
+      Estamos preparando a <strong>Área da Coordenação de Eventos</strong> para oferecer
+      mais controle, organização e eficiência na missão.
+      <br><br>
+      Em breve, acesso exclusivo para líderes e coordenadores.
+    </p>
+
+    <div class="status-box">
+      <i class="material-icons">construction</i>
+      Sistema em Desenvolvimento
+    </div>
+
+    <div class="actions">
+      <a href="https://eventos-mizraim.github.io/gestao/" class="btn btn-outline">
+        <i class="material-icons">arrow_back</i> Voltar ao Site
+      </a>
+      <a href="https://wa.me/55" class="btn btn-primary">
+        <i class="material-icons">support_agent</i> Falar com Suporte
+      </a>
+    </div>
+
+    <footer>
+      © 2025 LEGENDÁRIOS – MIZRAIM | LIMITE DUPLO<br>
+      "O ferro afia o ferro"
+    </footer>
+  </div>
+
+</body>
+</html>
